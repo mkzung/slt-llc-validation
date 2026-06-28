@@ -1,0 +1,2 @@
+torch==2.12.1
+devinterp==1.3.2
